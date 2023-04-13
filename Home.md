@@ -10,3 +10,8 @@
 * [Paragraphs](https://user-images.githubusercontent.com/26513023/231086049-ce5c1e6a-6a1b-468a-a530-7b6192c0d3c6.png)
 
 [My board](https://github.com/users/Dumspy/projects/1)
+
+### Softwareudviklingsmodeller
+1. Vandsfaldsmodel (Da man selv er kunden og enklte mand som arbejder på projecket)
+1. Agile (Da det er et stort firma med mange udviklere og projektet er stort og omfattende er det også vigtigt at få bruger feedback fra brugerne)
+1. Vandsfaldsmodel (Da kunden ikke ønsken indflydese på designed og den endelige bruger oplevelse ikke har en betydning)
