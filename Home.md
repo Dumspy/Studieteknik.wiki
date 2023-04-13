@@ -1,5 +1,5 @@
 # Studieteknik
-### [Se målepind](https://github.com/Dumspy/Studieteknik/wiki/Målpind-Læringsmål)
+### [Se målepind](https://github.com/Dumspy/Studieteknik/wiki/M%C3%A5lpinde-L%C3%A6ringsm%C3%A5l)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Italic and Bold](https://user-images.githubusercontent.com/26513023/231085406-17803f77-0087-4426-8672-8262d61a64d2.png)
 * [Headers](https://user-images.githubusercontent.com/26513023/231085617-14d330e8-2fbb-49a5-8222-220675ef1706.png)
