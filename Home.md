@@ -18,3 +18,5 @@
 
 ### User story
 Som bruger ønsker jeg mulighed for at slå/søg et fag op og se information om faget så som hvilket elver og lære der deltager i faget
+
+### [Use case (uml)](https://user-images.githubusercontent.com/26513023/231963924-6214df34-275d-4a0b-86e1-b5334cd76afd.png)
