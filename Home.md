@@ -17,4 +17,4 @@
 1. Agile (Selvom kunden ikke ønsken indflydese på designed og den endelige bruger oplevelse ikke har en betydning da du stadige udviklere et støre projekt)
 
 ### User story
-Som bruger ønsker jeg mulighed for at slå et fag op og se information om faget så som hvilket elver og lære der deltager i faget
+Som bruger ønsker jeg mulighed for at slå/søg et fag op og se information om faget så som hvilket elver og lære der deltager i faget
