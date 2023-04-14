@@ -20,3 +20,6 @@
 Som bruger ønsker jeg mulighed for at slå/søg et fag op og se information om faget så som hvilket elver og lære der deltager i faget
 
 ### [Use case (uml)](https://user-images.githubusercontent.com/26513023/231963924-6214df34-275d-4a0b-86e1-b5334cd76afd.png)
+### [User case description](https://user-images.githubusercontent.com/26513023/231990326-7f9ea10a-6a84-4c8a-a800-ec798dcec1eb.png)
+### [Wireframe](https://user-images.githubusercontent.com/26513023/231990201-b0b86e7a-a126-439b-a596-16477cef5579.png)
+### [Mockup/Prototype](https://www.figma.com/file/xGWaqOGIh9CFfy36rpVAqs/Studieteknik-Mockup%2FPrototype?node-id=0%3A1&t=GOeJRio15B1siZnu-1)
