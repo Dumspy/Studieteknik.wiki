@@ -14,7 +14,7 @@
 ### Softwareudviklingsmodeller
 1. Vandsfaldsmodel (Da man selv er kunden og enklte mand som arbejder på projecket)
 1. Agile (Da det er et stort firma med mange udviklere og projektet er stort og omfattende er det også vigtigt at få bruger feedback fra brugerne)
-1. Agile (Selvom kunden ikke ønsken indflydese på designed og den endelige bruger oplevelse men da du stadige har en støre bruger base gir det i mit hoved mening at bruge agile da du stadige ville få en form for feedback og arbejde med pr sprint)
+1. Agile (Selvom kunden ikke ønsken indflydese på designed og den endelige bruger oplevelse men da du stadige har en støre bruger base gir det i mit hoved mening at bruge agile da du stadige ville få feedback der kan arbejde med pr sprint)
 
 ### User story
 Som bruger ønsker jeg mulighed for at slå/søg et fag op og se information om faget så som hvilket elver og lære der deltager i faget
